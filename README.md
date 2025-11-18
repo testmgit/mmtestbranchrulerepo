@@ -1,0 +1,2 @@
+# mmtestbranchrulerepo
+branch rule
